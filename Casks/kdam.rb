@@ -13,7 +13,7 @@ cask "kdam" do
   url "https://github.com/12rithy/homebrew-kdam/releases/download/v#{version}/Kdam-#{version}.pkg"
   name "Kdam Keyboard"
   desc "Khmer input method, with romanized Khmer"
-  homepage "https://github.com/12rithy/homebrew-kdam"
+  homepage "https://12rithy.github.io/kdam-privacy/mac.html"
 
   livecheck do
     url :url
