@@ -1,6 +1,6 @@
 # Kdam Keyboard for Mac
 
-The Homebrew tap of Kdam for Mac, a Khmer input method: Khmer on the NiDA layout and Khmer with Latin letters
+The Homebrew tap of [Kdam for Mac](https://12rithy.github.io/mac.html), a Khmer input method: Khmer on the NiDA layout and Khmer with Latin letters
 (type knhom, pick ខ្ញុំ), with word suggestions under your text, in every app. Apple silicon, macOS 14 or later.
 
 ```bash
