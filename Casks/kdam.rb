@@ -7,8 +7,8 @@
 # macos/package.sh --notarize writes the version and the package's checksum in here; nothing else changes per release.
 # Homebrew runs the package's installer; turning Kdam on is left to the user, as macOS wants (the caveats say how).
 cask "kdam" do
-  version "1.0"
-  sha256 "e87d339c1f11f74579804c1114d2771479e68d802af00afb146b2cd94d3eb7e8"
+  version "1.1"
+  sha256 "e14517996a860624d51bac95eb44439f0b8e22fe75a64bf1cdd480375346580d"
 
   url "https://github.com/12rithy/homebrew-kdam/releases/download/v#{version}/Kdam-#{version}.pkg"
   name "Kdam Keyboard"
